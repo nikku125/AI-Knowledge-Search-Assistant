@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+sentence-transformers
+spacy
+google-genai
+python-dotenv
+torch
+transformers
+huggingface-hub
+tqdm
+scipy
+joblib
+requests
